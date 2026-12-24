@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "login": "luca-1802",
-  "sampled_at": "2026-12-23T14:53:50Z",
+  "sampled_at": "2026-12-24T14:51:17Z",
   "profile": {
     "name": "Luca",
     "followers": 6,
@@ -38,7 +38,7 @@
       "language": "Python",
       "description": "",
       "is_fork": false,
-      "pushed_at": "2026-12-22T15:00:40Z"
+      "pushed_at": "2026-12-23T14:54:12Z"
     },
     {
       "name": "weather-cli",
@@ -100,6 +100,13 @@
   ],
   "commits": [
     {
+      "sha": "85e3eb5363ba92b71da604edc9ba854620ac1e83",
+      "created_at": "2026-12-23T14:54:11Z",
+      "repo": "luca-1802",
+      "message": "commit 85e3eb5",
+      "url": "https://github.com/luca-1802/luca-1802/commit/85e3eb5363ba92b71da604edc9ba854620ac1e83"
+    },
+    {
       "sha": "b52d58402e56111ff629582d8abe016393337d65",
       "created_at": "2026-12-22T15:00:39Z",
       "repo": "luca-1802",
@@ -112,13 +119,6 @@
       "repo": "luca-1802",
       "message": "commit 556028f",
       "url": "https://github.com/luca-1802/luca-1802/commit/556028f50ada4d7231ceb1aa96b291773fe8b3a3"
-    },
-    {
-      "sha": "5f64274a83a8f612a2c8f3b9b7f259154a10f1be",
-      "created_at": "2026-12-20T13:20:43Z",
-      "repo": "luca-1802",
-      "message": "commit 5f64274",
-      "url": "https://github.com/luca-1802/luca-1802/commit/5f64274a83a8f612a2c8f3b9b7f259154a10f1be"
     },
     {
       "sha": "b18ccc64c4d103f875522adc120e4f3af5e4dd15",
@@ -158,10 +158,6 @@
   ],
   "events": [],
   "activity": [
-    {
-      "date": "2026-11-24",
-      "count": 0
-    },
     {
       "date": "2026-11-25",
       "count": 0
@@ -276,6 +272,10 @@
     },
     {
       "date": "2026-12-23",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
       "count": 0
     }
   ]
